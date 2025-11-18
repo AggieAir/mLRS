@@ -219,6 +219,16 @@ The default selection of frequency bands can be overruled by feature defines.
 #endif
 
 
+//-- AggieAir custom boards
+
+#ifdef TX_AGGIEAIR_E22_G431CB
+  #define DEVICE_NAME "AggieAir E22 G431C 400MHz"
+  #define DEVICE_IS_TRANSMITTER
+  #define DEVICE_HAS_SX126x
+  #define FREQUENCY_BAND_433_MHZ
+#endif
+
+
 //-- DIY Boards, 2.4 GHz Devices
 
 #ifdef RX_DIY_BOARD01_F103CB

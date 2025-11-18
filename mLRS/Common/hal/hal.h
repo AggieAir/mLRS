@@ -184,6 +184,11 @@ Note: Some "high-level" features are set for each device in the device_conf.h fi
 #include "stm32/tx-hal-FRM303-f072cb.h"
 #endif
 
+//-- AggieAir custom boards
+
+#ifdef TX_AGGIEAIR_E22_G431CB
+#include "stm32/tx-hal-aggieair-e22-g431cb.h"
+#endif
 
 //-- DIY Boards, 2.4 GHz Devices
 
